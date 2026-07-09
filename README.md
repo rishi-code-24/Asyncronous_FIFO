@@ -1,1 +1,1 @@
-# Asyncronous_FIFO
+# Asynchronous_FIFO
